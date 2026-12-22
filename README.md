@@ -62,3 +62,4 @@ Spend your first week on one voice panel only. Learn what the ladder filter and 
 Gforce Oberheim Ob E is a software emulation; Oberheim and OB-E are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behavior may differ across plugin versions.
 
 <!-- m:e64cd985ad -->
+
